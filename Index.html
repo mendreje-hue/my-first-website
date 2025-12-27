@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You Chose Me ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px; /* space sa gilid */
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      text-align: center;
+    }
+
+    .box {
+      background: #fff;
+      padding: 50px 45px; /* pababa at sagilid */
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+      max-width: 520px;
+      width: 100%;
+      margin: auto; /* center horizontally */
+    }
+
+    h1 {
+      color: #ff5f7e;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background: #ff5f7e;
+      color: white;
+    }
+
+    .no {
+      background: #ddd;
+    }
+
+    .yes:hover {
+      transform: scale(1.1);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    #content {
+      margin-top: 40px;
+    }
+
+    .message {
+      font-size: 1.15rem;
+      color: #ff5f7e;
+      margin-bottom: 40px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 40px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Who will you choose? ❤️</h1>
+    <p>Choose wisely 😌</p>
+
+    <button class="yes" onclick="chooseMe()">You 💕</button>
+    <button class="no" onmouseover="moveNo()">Someone else 🙄</button>
+
+    <!-- REVEAL CONTENT -->
+    <div id="content" class="hidden">
+      <div class="message">
+        You chose me 🥹❤️  
+        And I’ll always choose you. I love you and I miss you so much!
+      </div>
+
+      <!-- IMAGE -->
+      <img src="c:\Users\ellaine\Downloads\8f08d859-d42c-41ab-b0c1-b9bd9620cbdd.jpg" alt="Our Photo">
+
+      <!-- VIDEO -->
+      <video controls>
+        <source src="c:\Users\ellaine\Downloads\54e056e1-985e-492b-a620-46036c5c0650.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <script>
+    function chooseMe() {
+      document.getElementById("content").classList.remove("hidden");
+    }
+
+    function moveNo() {
+      const btn = document.querySelector(".no");
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+
+</body>
+</html>
